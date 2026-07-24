@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ท่องเที่ยวดอยอินทนนท์ - สัมผัสอากาศบริสุทธิ์สูงสุดแห่งสยาม</title>
+    <style>
+        /* สไตล์พื้นฐานและการจัดหน้า */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Kanit', sans-serif, Tahoma;
+        }
+
+        body {
+            background-color: #f0f7f4;
+            color: #2d3748;
+            line-height: 1.6;
+        }
+
+        /* 1. ส่วนหัวเว็บไซต์ (Header) */
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* คอนเทนเนอร์หลัก */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        /* 2. ส่วนเนื้อหา (Content) */
+        .content h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 15px;
+            margin: 20px 0;
+            justify-content: space-between;
+        }
+
+        .gallery img {
+            width: 32%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .content p {
+            margin-bottom: 15px;
+            text-indent: 30px;
+        }
+
+        .content-list {
+            margin: 15px 0 25px 40px;
+        }
+
+        /* 3. ระบบแสดงความคิดเห็น (Comment Section) */
+        .comment-section {
+            margin-top: 40px;
+            border-top: 2px solid #eee;
+            padding-top: 20px;
+        }
+
+        .comment-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .comment-form input, 
+        .comment-form textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .comment-form textarea {
+            resize: vertical;
+            height: 80px;
+        }
+
+        .comment-form button {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .comment-form button:hover {
+            background-color: #1b5e20;
+        }
+
+        .comment-list {
+            margin-top: 15px;
+        }
+
+        .comment-item {
+            background-color: #f7fafc;
+            border-left: 4px solid #2e7d32;
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .comment-item strong {
+            color: #2d3748;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* 4. ส่วนท้ายเว็บไซต์ (Footer) */
+        footer {
+            background-color: #1a202c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. ส่วนหัวเว็บไซต์ (Header) -->
+    <header>
+        <h1>⛰️ เที่ยวดอยอินทนนท์</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">เกี่ยวกับสถานที่</a></li>
+                <li><a href="#highlights">จุดไฮไลท์</a></li>
+                <li><a href="#comments">ความคิดเห็น</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- 2. ส่วนเนื้อหา (Content) -->
+        <section class="content" id="about">
+            <h2>สัมผัสธรรมชาติและความหนาวเย็น ณ ยอดดอยอินทนนท์</h2>
+
+            <!-- รูปภาพอย่างน้อย 3 รูป -->
+            <div class="gallery">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500" alt="บรรยากาศธรรมชาติ">
+                <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=500" alt="วิวทิวทัศน์ภูเขา">
+                <img src="https://images.unsplash.com/photo-1598971861713-54ad16a7e72e?w=500" alt="วัดและสถาปัตยกรรม">
+            </div>
+
+            <!-- ข้อมูลไม่น้อยกว่า 3 ย่อหน้า -->
+            <p>
+                อุทยานแห่งชาติดอยอินทนนท์ ตั้งอยู่ในจังหวัดเชียงใหม่ เป็นยอดเขาที่สูงที่สุดในประเทศไทย โดยมีความสูงจากระดับน้ำทะเลปานกลางถึง 2,565 เมตร ทำให้มีสภาพอากาศที่เย็นสบายตลอดทั้งปี และในช่วงฤดูหนาวก็จะมีอากาศหนาวจัดจนเกิดปรากฏการณ์เหมยขาบ หรือแม่คะนิ้ง บนยอดหญ้าอยู่บ่อยครั้ง
+            </p>
+
+            <p id="highlights">
+                สถานที่ท่องเที่ยวบนดอยอินทนนท์มีหลากหลาย ทั้งเส้นทางศึกษาธรรมชาติกิ่วแม่ปานซึ่งเป็นจุดชมวิวทะเลหมอกที่สวยงาม พระมหาธาตุนภเมทนีดลและพระมหาธาตุนภพลภูมิสิริอันประดิษฐานอย่างน่าศรัทธา ตลอดจนน้ำตกสวยงามอีกหลายแห่ง เช่น น้ำตกวชิรธาร และน้ำตกแม่ยะ ที่มีน้ำไหลตลอดทั้งปี
+            </p>
+
+            <p>
+                การมาเยือนดอยอินทนนท์นอกจากจะได้สัมผัสอากาศอันบริสุทธิ์และวิวทิวทัศน์ธรรมชาติอันตระการตาแล้ว นักท่องเที่ยวยังสามารถเรียนรู้วิถีชีวิตของชาวไทยภูเขา และอุดหนุนผลผลิตทางการเกษตรเมืองหนาวจากโครงการหลวงได้อีกด้วย นับเป็นจุดหมายปลายทางที่ไม่ควรมองข้ามสำหรับผู้ที่รักการเดินทาง
+            </p>
+
+            <!-- รายการแบบ Bullet อย่างน้อย 1 รายการ -->
+            <h3>สิ่งที่ไม่ควรพลาดเมื่อมาเยือนดอยอินทนนท์:</h3>
+            <ul class="content-list">
+                <li>ชมพระอาทิตย์ขึ้นและทะเลหมอกยามเช้าที่จุดชมวิวกิ่วแม่ปาน</li>
+                <li>กราบสักการะพระมหาธาตุนภเมทนีดล และพระมหาธาตุนภพลภูมิสิริ</li>
+                <li>ถ่ายรูปกับป้าย "สูงสุดแผ่นดินสยาม" บนยอดดอยอินทนนท์</li>
+                <li>แวะชมความงดงามของน้ำตกวชิรธาร</li>
+                <li>ชิมกาแฟสดและผลไม้เมืองหนาวที่ตลาดชาวเขา</li>
+            </ul>
+        </section>
+
+        <!-- 3. ระบบแสดงความคิดเห็น (Comment Section) -->
+        <section class="comment-section" id="comments">
+            <h2>แสดงความคิดเห็น / แนะนำที่เที่ยว</h2>
+            
+            <form class="comment-form" id="commentForm">
+                <input type="text" id="nameInput" placeholder="กรอกชื่อของคุณ" required>
+                <textarea id="commentInput" placeholder="แบ่งปันประสบการณ์ หรือสอบถามข้อมูลเพิ่มเติม..." required></textarea>
+                <button type="submit">ส่งความคิดเห็น</button>
+            </form>
+
+            <div class="comment-list" id="commentList">
+                <!-- ความคิดเห็นจะมาแสดงบริเวณนี้ -->
+            </div>
+        </section>
+    </div>
+
+    <!-- 4. ส่วนท้ายเว็บไซต์ (Footer) -->
+    <footer>
+        <p>จัดทำโดย: ด.ญ.ชญานิศ มังยะสุ</p>
+        <p>ชั้นมัธยมศึกษาปีที่ 3/2 | ปีการศึกษา 2569</p>
+    </footer>
+
+    <!-- คำสั่ง JavaScript สำหรับระบบแสดงความคิดเห็น -->
+    <script>
+        const commentForm = document.getElementById('commentForm');
+        const nameInput = document.getElementById('nameInput');
+        const commentInput = document.getElementById('commentInput');
+        const commentList = document.getElementById('commentList');
+
+        commentForm.addEventListener('submit', function(event) {
+            event.preventDefault(); // ป้องกันหน้าเว็บรีเฟรชเมื่อกดส่ง
+
+            const nameText = nameInput.value.trim();
+            const commentText = commentInput.value.trim();
+
+            if (nameText !== "" && commentText !== "") {
+                // สร้าง Element สำหรับความคิดเห็นใหม่
+                const newComment = document.createElement('div');
+                newComment.className = 'comment-item';
+                
+                newComment.innerHTML = `
+                    <strong>👤 ${nameText}</strong>
+                    <p>${commentText}</p>
+                `;
+
+                // แทรกความคิดเห็นใหม่ไว้บนสุด (prepend)
+                commentList.prepend(newComment);
+
+                // ล้างค่าในช่องกรอกข้อมูล
+                nameInput.value = '';
+                commentInput.value = '';
+            }
+        });
+    </script>
+</body>
+</html>
